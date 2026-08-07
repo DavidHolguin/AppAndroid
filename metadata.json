@@ -1,0 +1,8 @@
+{
+  "name": "Remix Job Gallery Organizer",
+  "description": "Convert job vacancy images from WhatsApp into an organized spreadsheet for easy tracking and career management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
